@@ -1,7 +1,7 @@
 <h1 align="center">Olá! Eu sou o Guilherme Santos 👋</h1>
 
 <p align="center">
-Desenvolvedor Front-end focado em criar interfaces modernas e funcionais.  
+Desenvolvedor Front-end focado em criar interfaces modernas e funcionais.<br>
 Atualmente estudando e evoluindo minhas habilidades em JavaScript, React e Node.js 🚀
 </p>
 
@@ -13,15 +13,6 @@ Atualmente estudando e evoluindo minhas habilidades em JavaScript, React e Node.
 
 </div>
 
-<br>
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=GuiSantosMacedo1&show_icons=true&theme=tokyonight"/>
-
-<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=GuiSantosMacedo1&layout=compact&theme=tokyonight"/>
-
-</div>
 ---
 
 ## 🚀 Tecnologias que uso no meu dia a dia
