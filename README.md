@@ -1,7 +1,7 @@
 <h1 align="center">Olá! Eu sou o Guilherme Santos 👋</h1>
 
 <p align="center">
-Desenvolvedor Front-end focado em criar interfaces modernas e funcionais.<br>
+Desenvolvedor Full Stack focado em criar interfaces modernas e funcionais.<br>
 Atualmente estudando e evoluindo minhas habilidades em JavaScript, React e Node.js 🚀
 </p>
 
